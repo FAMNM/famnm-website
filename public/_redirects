@@ -1,0 +1,4 @@
+# FRC Kickoff trivia join link (QR code points at famnm.club/trivia).
+# The "!" forces the rule even though dist/trivia/index.html exists.
+/trivia   https://brandmcd.com/famnm-trivia/kickoff   302!
+/trivia/  https://brandmcd.com/famnm-trivia/kickoff   302!
