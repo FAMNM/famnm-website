@@ -1,0 +1,22 @@
+---
+// Fallback for hosts that ignore public/_redirects. Netlify uses the
+// forced rule in _redirects before it ever serves this page.
+const target = "https://brandmcd.com/famnm-trivia/kickoff";
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Redirecting to FAMNM Kickoff Trivia</title>
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="refresh" content={`0; url=${target}`} />
+    <link rel="canonical" href={target} />
+    <script is:inline define:vars={{ target }}>
+      window.location.replace(target);
+    </script>
+  </head>
+  <body>
+    <p>Redirecting to <a href={target}>FAMNM Kickoff Trivia</a>.</p>
+  </body>
+</html>
